@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1127.1
+! Version: 2026.1203.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -211,10 +211,11 @@ anotepad.com##[class*="-ads"]
 anotepad.com##div.col-md-12:nth-of-type(2)
 
 ! - linkedin
-www.linkedin.com###ember60
-www.linkedin.com##.windows-upsell-banner
-www.linkedin.com##.ad-banner-container
-www.linkedin.com##[class*="premium-upsell"]
+@@||www.linkedin.com/sensorCollect/*
+linkedin.com###ember60
+linkedin.com##.windows-upsell-banner
+linkedin.com##.ad-banner-container
+linkedin.com##[class*="premium-upsell"]
 
 ! - jobplanet, 잡플래닛
 jobplanet.co.kr##[class$="__ads"]
@@ -332,12 +333,7 @@ inven.co.kr###commonpart_gamepc
 inven.co.kr###commonpart_market
 inven.co.kr##ad-shield-ads
 inven.co.kr##ad-shield-inventory
-inven.co.kr##.ad-area
-inven.co.kr##.ad-header
-inven.co.kr##.ad-left
-inven.co.kr##.ad-right
-inven.co.kr##.ad-right-side
-inven.co.kr##.ad-right2
+inven.co.kr##[class^="ad-"]
 inven.co.kr##.bbs-middle-ad
 inven.co.kr##.center-part
 inven.co.kr##.commu-right div:nth-of-type(3)
@@ -346,6 +342,10 @@ inven.co.kr##.imt_banner
 inven.co.kr##.inven-float-alarm
 inven.co.kr##.minAd
 inven.co.kr##.mobileDaNs1
+inven.co.kr##.sc-banner
+inven.co.kr##[class$="top-ad"]
+inven.co.kr##aside > div:has(.ad-right2)
+inven.co.kr##figure > figcaption
 
 ! - iq.com
 @@||fundingchoicesmessages.google.com^$script,domain=www.iq.com
@@ -404,6 +404,10 @@ investing.com##[class*="adNotification"]
 investing.com##[class*="mid-page-promo-btn"]
 investing.com##strong
 investing.com###__next > div:has([class$="shadow-dialog"]:has-text("광고"))
+investing.com##.data-\[nbs-state\=filled\]\:animate-pre-header-expand
+investing.com##[src^="https://nbs.investing.com"]
+investing.com###regwall-container
+investing.com##.justify-center.items-center.select-none:has-text(무료)
 
 ! - finup
 stock.finup.co.kr##[src^="https://img.finup.co.kr/stock/Banner"]
@@ -3209,6 +3213,7 @@ roms.danielspringer.at##[href^="https://tradingshenzhen.com/de/"]
 howtogeek.com##.adblock::backdrop:style(backdrop-filter: unset; background: unset;)
 wherewindsmeet.th.gl##div > div:has(> div > div > span:has-text(/광고|AD​ Free/))
 wwmmap.kr##.ad-container
+wwmmap.kr##[aria-live="assertive"]:has-text(광고)
 myonecare.co.kr###div_advert
 missav-ok.com##div:has(> [class^="streamer-container"])
 vineedu.co.kr##+js(interval, , ,100)
@@ -3348,7 +3353,7 @@ javtiful.com##[aria-label="Announcement"]
 javtiful.com##[class$="banner"]
 javtiful.com##[class$="partner"]
 javtiful.com##[data-front-feature-placement]
-javtiful.com##article[class]:has([src$=".js"])
+javtiful.com##.video-card--partner.video-card
 ||bkcdn.net^
 /TMS/tracking?
 
