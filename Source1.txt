@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1203.2
+! Version: 2026.1205.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -346,6 +346,22 @@ inven.co.kr##[class$="top-ad"]
 inven.co.kr##aside > div:has(.ad-right2)
 inven.co.kr##figure > figcaption
 
+! - Game Stats, 게임 관련 전적
+! op.gg
+||talk.op.gg/images/banner$image
+op.gg##.premium-banner
+op.gg##[id*="div-gpt-ad"]
+op.gg#@##__next > div[class^="css-"]:has(> div[id^="div-gpt-ad"])
+op.gg#@#[id^="div-gpt-ad"]:not([class]):upward(div[class])
+pubg.op.gg##[id*="ad-container"]
+talk.op.gg##[src="/images/300x300_web.png"]
+! GameMeca
+gamemeca.com###sliderBox
+gamemeca.com##.event-right
+gamemeca.com##.content-top-add
+! etc, 기타
+game8.co##[class^="mv-ad"]
+
 ! - iq.com
 @@||fundingchoicesmessages.google.com^$script,domain=www.iq.com
 iq.com##.popup-container
@@ -357,18 +373,6 @@ discord.com##aside[class^="upsellContainer"]
 discord.com##[class^="container"][style^="background-image"]
 discord.com##[data-list-item-id$="nitro"]
 discord.com##[data-list-item-id^="private-channels"][href="/shop"]
-
-! - aagag
-aagag.com#@#ins.adsbygoogle
-aagag.com#$#.la { height: 0px !important; width: 0px !important; }
-aagag.com#@#.la:style(height: 0px !important; width: 0px !important;)
-@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=aagag.com
-aagag.com##.bottom.center.sAlert
-aagag.com##.la
-aagag.com##.mid.la
-aagag.com##.mid2.la
-aagag.com##.l300x250
-aagag.com##.tleft
 
 ! - 인베스팅, investing / 모바일, 웹 포함
 investing.com###Side_Block_Facebook
@@ -1229,7 +1233,6 @@ bloter.net##.ad-template
 businesstimes.com.sg##.font-poppins.text-center
 byline.network##.wp-block-image
 fkfdn.co.kr##[href^="/ad_link.php"]
-gamemeca.com##.content-top-add
 hypebeast.kr##.active
 industrynews.co.kr##div.gl-banner:has([src*="bannerpop"])
 instiz.net##.market_preview
@@ -1244,18 +1247,10 @@ newspic.kr##.banner_view
 openads.co.kr##.adBanner
 sisajournal-e.com##[class*="cover-banner"]
 sportsworldi.com##[src*="ads"]
+spotvnews.co.kr##.top_banner
 sundaynewsusa.com##.td-is-sticky.td-pb-span4.tdc-column.vc_column_container.wpb_column.tdi_121.vc_column
 tvreport.co.kr##.adsbygoogle
 weekly.hankooki.com###wingBanner
-
-! - op.gg
-||talk.op.gg/images/banner$image
-op.gg##.premium-banner
-op.gg##[id*="div-gpt-ad"]
-op.gg#@##__next > div[class^="css-"]:has(> div[id^="div-gpt-ad"])
-op.gg#@#[id^="div-gpt-ad"]:not([class]):upward(div[class])
-pubg.op.gg##[id*="ad-container"]
-talk.op.gg##[src="/images/300x300_web.png"]
 
 ! - 모두닥, modoodoc
 modoodoc.com###banner-A
@@ -2211,6 +2206,17 @@ clien.net##[class^="list_"]:has(.ad_banner)
 ! ygosu / 와이고수
 ygosu.com,ppss.kr,tgd.kr##+js(no-setTimeout-if, [native code], 0)
 ygosu.com##+js(abort-on-stack-trace, XMLHttpRequest.prototype.send, /th:\d+\s+[a-zA-Z]\d\/<@[^\t]+\t\s[a-zA-Z]\d@|th:\d+\s+in[a-zA-Z\d:;]+\t\s[a-zA-Z]\d\si/)
+! aagag
+aagag.com#@#ins.adsbygoogle
+aagag.com#$#.la { height: 0px !important; width: 0px !important; }
+aagag.com#@#.la:style(height: 0px !important; width: 0px !important;)
+@@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=aagag.com
+aagag.com##.bottom.center.sAlert
+aagag.com##.la
+aagag.com##.mid.la
+aagag.com##.mid2.la
+aagag.com##.l300x250
+aagag.com##.tleft
 ! dvdprime
 dvdprime.com###top_banner
 dvdprime.com##[id^="ad_view"]
@@ -3217,9 +3223,6 @@ myonecare.co.kr###div_advert
 missav-ok.com##div:has(> [class^="streamer-container"])
 vineedu.co.kr##+js(interval, , ,100)
 gcamloader.com##.vpnverseadimg
-game8.co##[class^="mv-ad"]
-gamemeca.com###sliderBox
-gamemeca.com##.event-right
 extrememanual.net##.adsbygoogle
 computerbase.de##[class^="adbox"]
 themoviedb.org###onetrust-consent-sdk
