@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1206.1
+! Version: 2026.1206.3
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -3025,6 +3025,28 @@ anilife.app##.sm\:grid-cols-2
 ||toonkor*.*/*/*logo*
 ||wftoon*.com/*/*/logo*
 ||wtwt*.com/*/logo.$image
+! toonkor
+||toonkor.net/bann/*$image
+toonkor.net##[class$="mobile-banner"]
+toonkor.net##.view-wrap > div > div > div
+! blacktoon, 블랙툰
+/^https:\/\/blacktoon[0-9]+\.com\/poster_js\/[0-9]+\.js/
+blacktoon590.com,blacktoon589.com,blacktoon588.com,blacktoon587.com,blacktoon586.com,blacktoon585.com,blacktoon584.com,blacktoon583.com,blacktoon582.com,blacktoon581.com,blacktoon580.com,blacktoon579.com,blacktoon578.com,blacktoon577.com,blacktoon576.com,blacktoon575.com,blacktoon574.com,blacktoon573.com,blacktoon572.com,blacktoon571.com,blacktoon570.com##.banner
+blacktoon590.com,blacktoon589.com,blacktoon588.com,blacktoon587.com,blacktoon586.com,blacktoon585.com,blacktoon584.com,blacktoon583.com,blacktoon582.com,blacktoon581.com,blacktoon580.com,blacktoon579.com,blacktoon578.com,blacktoon577.com,blacktoon576.com,blacktoon575.com,blacktoon574.com,blacktoon573.com,blacktoon572.com,blacktoon571.com,blacktoon570.com##.toon-viewer-warp > div:has([href])
+! newxtoon
+||quicksharefiles.top/ads^$image
+||newxtoon5.com/build/assets/home-ad-popups-6UlIYRHN.js$script
+newxtoon20.com,newxtoon19.com,newxtoon18.com,newxtoon17.com,newxtoon16.com,newxtoon15.com,newxtoon14.com,newxtoon13.com,newxtoon12.com,newxtoon11.com,newxtoon10.com,newxtoon9.com,newxtoon8.com,newxtoon7.com,newxtoon6.com,newxtoon5.com##[data-scroll-target]
+newxtoon20.com,newxtoon19.com,newxtoon18.com,newxtoon17.com,newxtoon16.com,newxtoon15.com,newxtoon14.com,newxtoon13.com,newxtoon12.com,newxtoon11.com,newxtoon10.com,newxtoon9.com,newxtoon8.com,newxtoon7.com,newxtoon6.com,newxtoon5.com##.block.comic-link:has-text(광고)
+newxtoon20.com,newxtoon19.com,newxtoon18.com,newxtoon17.com,newxtoon16.com,newxtoon15.com,newxtoon14.com,newxtoon13.com,newxtoon12.com,newxtoon11.com,newxtoon10.com,newxtoon9.com,newxtoon8.com,newxtoon7.com,newxtoon6.com,newxtoon5.com##.items-start:has-text(광고)
+newxtoon20.com,newxtoon19.com,newxtoon18.com,newxtoon17.com,newxtoon16.com,newxtoon15.com,newxtoon14.com,newxtoon13.com,newxtoon12.com,newxtoon11.com,newxtoon10.com,newxtoon9.com,newxtoon8.com,newxtoon7.com,newxtoon6.com,newxtoon5.com##[alt$="광고"]
+newxtoon20.com,newxtoon19.com,newxtoon18.com,newxtoon17.com,newxtoon16.com,newxtoon15.com,newxtoon14.com,newxtoon13.com,newxtoon12.com,newxtoon11.com,newxtoon10.com,newxtoon9.com,newxtoon8.com,newxtoon7.com,newxtoon6.com,newxtoon5.com##.bg-black:has-text(광고)
+newxtoon20.com,newxtoon19.com,newxtoon18.com,newxtoon17.com,newxtoon16.com,newxtoon15.com,newxtoon14.com,newxtoon13.com,newxtoon12.com,newxtoon11.com,newxtoon10.com,newxtoon9.com,newxtoon8.com,newxtoon7.com,newxtoon6.com,newxtoon5.com##.w-full.h-full.block
+! yatoon
+||yatoon*.com/*/ad.jpg$image
+||yatoon*.com/*/drama*.jpg$image
+||yatoon*.asia/data/banner$image
+asia##.banner-section
 ! tkor
 @@||tkor.*/data/wtoon^
 @@||tkr*.com/*/btn_submit_comment.gif$image
@@ -3051,9 +3073,6 @@ newtoki26.org,newtoki28.org,newtoki30.org,newtoki27.org,newtoki12.org,newtoki14.
 newtoki26.org,newtoki28.org,newtoki30.org,newtoki27.org,newtoki12.org,newtoki14.org,newtoki13.org,newtoki22.org,newtoki24.org,newtoki23.org,newtoki20.org,newtoki29.org,newtoki25.org,newtoki21.org,newtoki10.org,newtoki19.org,newtoki16.org,newtoki17.org,newtoki11.org,newtoki15.org,newtoki18.org,newtoki9.org,newtoki8.org,newtoki7.org,newtoki6.org,newtoki5.org,newtoki4.org,newtoki3.org,newtoki2.org,newtoki1.org##section > button
 ! wfwf, 늑대툰
 wfwf440.com,wfwf439.com,wfwf438.com,wfwf437.com,wfwf436.com,wfwf435.com,wfwf434.com,wfwf433.com,wfwf432.com,wfwf431.com,wfwf430.com,wfwf429.com,wfwf428.com,wfwf427.com,wfwf426.com,wfwf425.com,wfwf424.com,wfwf423.com,wfwf422.com,wfwf421.com,wfwf420.com,wfwf419.com,wfwf418.com,wfwf417.com,wfwf416.com,wfwf415.com,wfwf414.com,wfwf413.com,wfwf412.com##.modal-overlay
-! blacktoon, 블랙툰
-/^https:\/\/blacktoon[0-9]+\.com\/poster_js\/[0-9]+\.js/
-blacktoon450.com,blacktoon449.com,blacktoon448.com,blacktoon447.com,blacktoon446.com,blacktoon445.com,blacktoon444.com,blacktoon443.com,blacktoon442.com,blacktoon441.com,blacktoon440.com,blacktoon439.com,blacktoon438.com,blacktoon437.com,blacktoon436.com,blacktoon435.com,blacktoon434.com,blacktoon433.com,blacktoon432.com,blacktoon431.com,blacktoon430.com,blacktoon429.com,blacktoon428.com,blacktoon427.com,blacktoon426.com,blacktoon425.com,blacktoon424.com,blacktoon423.com,blacktoon422.com,blacktoon421.com,blacktoon420.com,blacktoon419.com,blacktoon418.com,blacktoon417.com,blacktoon416.com,blacktoon415.com##.banner
 ! funbe
 ||funbe*.com/images/*.$image
 ! 11toon, 103.204.13.68:8904
@@ -3087,8 +3106,6 @@ ondomana.com##[class^="each_bn_long"]
 ||joatoon*.com/*/ad/$image
 ||sektoon.me/*/*.gif$image
 ||www.smilemanga.com/img/*.gif$image
-||yatoon*.com/*/ad.jpg$image
-||yatoon*.com/*/drama*.jpg$image
 ||vortexscans.org/push-sw.js$script,1p,important
 asuracomic.net##.ai-sticky-widget
 asuracomic.net##.justify-center.w-full
