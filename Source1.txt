@@ -1713,12 +1713,11 @@ store.kakao.com##.area_mybnr
 store.kakao.com##.inner_slide
 store.kakao.com##cu-carousel
 store.kakao.com##fu-view-main-top-banner
-! Kakao Pay
-! KakaoTalk-App
-@@||vsak1.play.kakao.com^
+! KakaoTalk-App, 카톡
 @@||vscf.play.kakao.com^
 @@||kamp.kakao.com^
 ||shortformstats.kakao.com^$important,app=com.kakao.talk
+!vsak1.play.kakao.com/s-kakao_shorts^
 ! tistory
 @@||tistory.com/manage
 @@||www.tistory.com^
