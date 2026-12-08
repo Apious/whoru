@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1208.1
+! Version: 2026.1208.2
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -449,6 +449,11 @@ tube-box.co.kr##div
 ||m.bustago.or.kr:444/*/*/*/*_banner.$image
 
 ! - News Paper Ads / 뉴스
+! yonhapnewstv
+yonhapnewstv.co.kr##.bannerTop
+yonhapnewstv.co.kr##.view-ad-center
+yonhapnewstv.co.kr##.article-body-ad
+yonhapnewstv.co.kr##.ad
 ! osen
 osen.co.kr##.adsbygoogle
 osen.co.kr###banner-top
@@ -2639,6 +2644,8 @@ leeapk.com#$#html { overflow: auto !important; }
 leeapk.com###stickyAd
 leeapk.com##[class^="mb"]:has(> [class^="acrp-ad"])
 leeapk.com##[id="acrp-sticky-wrap"]
+leeapk.com##[id$="-wrap"]:has-text(disabled)
+leeapk.com##[class^="mb"]:has(> div > div [src])
 ! gocmod
 gocmod.com###gm-float-widget
 gocmod.com###gm-big-popup
