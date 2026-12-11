@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1209.1
+! Version: 2026.1211.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -2279,7 +2279,7 @@ zod.kr##[href^="https://zod.kr/go"]
 ||edge-mqtt.facebook.com^
 facebook.com##[data-pagelet^="FeedUnit_"]:has-text(광고)
 
-! - 다운로드, uptodown,devuploads,dailyuploads,uploadrar,uplod,dailyenter,douploads,intoupload,workupload,mediafire,upfiles-urls,djxmaza,febbox, send-anywhere, zdrive, filepuma, nitroflare
+! - 다운로드, uptodown,devuploads,dailyuploads,uploadrar,uplod,dailyenter,douploads,intoupload,workupload,mediafire,upfiles-urls,djxmaza,febbox, send-anywhere, zdrive, filepuma, nitroflare, upfilesgo
 ! nitroflare
 nitroflare.com###superbox-wrapper
 nitroflare.com###superbox-overlay
@@ -2344,6 +2344,10 @@ dropgalaxy.com##iframe[title="DropGalaxy File Download Tutorial"]
 upfiles-urls.com##[class="ad-element"]
 upfiles.app##.faqs
 upfiles.app##fieldset
+! upfilesgo
+@@||centratag.com^$domain=upfilesgo.com
+@@||adsboosters.xyz^$domain=upfilesgo.com
+@@||cleverwebserver.com^$domain=upfilesgo.com
 ! upfion
 upfion.com##.faqs
 upfion.com##fieldset
