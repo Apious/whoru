@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1211.1
+! Version: 2026.1211.2
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -3393,6 +3393,10 @@ javtiful.com##.video-card--partner.video-card
 @@/.*/$permissions=private-state-token-issuance=(),document
 @@/.*/$permissions=join-ad-interest-group=(),document
 @@/.*/$permissions=browsing-topics=(),document
+
+! - Exception due to AdGuard filter error, reported to Adguard
+! 261211
+x.com#@#+js(json-prune, data.*.home_timeline_urt.instructions.*.entries.[-].content.content.*.advertiser_results data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.content.*.advertiser_results data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.content.*.advertiser_results)
 
 ! - 기타 예외
 @@||febbox.com^
