@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1211.2
+! Version: 2026.1211.3
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -2391,6 +2391,10 @@ modsfire.com##.inf-down
 modsfire.com##[class^="disc-tabbing"]
 modsfire.com##.download-wrp
 modsfire.com##mf-offer
+! cloudfam
+cloudfam.io###cf-system-notice
+cloudfam.io##.cf-premium-upsell
+cloudfam.io###preload-monthly-promo-modal
 ! cloud-etc, 다운로더-기타
 @@||dailyuploads.net^
 @@||googleusercontent.com^$domain=foodtechnos.in
@@ -3237,8 +3241,6 @@ surffing.net##.main:style(min-height: unset !important;)
 crxsoso.com##[class$="_banner"]
 crxsoso.com##.sidebar:has(a[href^="https://www.openseer.ai"])
 stackexchange.com###onetrust-consent-sdk
-cloudfam.io###cf-system-notice
-cloudfam.io##.cf-premium-upsell
 zeta-ai.io##[class^="flex flex-col gap"]:has([data-sentry-component="WrappedCarousel"])
 benefitshub.co.kr##.footer-bar-align-right.footer-bar-active.site-footer.no-wpr-lazyrender
 wisecleaner.com##.part-bottom-banner.main-wrap
