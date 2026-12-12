@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1211.3
+! Version: 2026.1213.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -2294,6 +2294,7 @@ cloud.rahim-soft.com##div.fileoption > ul
 uploadrar.com###commonId > [href]
 uploadrar.com##.hide2
 uploadrar.com##[id$="cookie-notice"]
+uploadrar.com##[class="card-body"]
 ! devuploads
 jytechs.in##.click-form
 jytechs.in##.home-heading
