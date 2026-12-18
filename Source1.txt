@@ -1852,37 +1852,32 @@ gemini.google.com##.capabilities-disclaimer
 @@||learn.dict.naver.com^
 @@||m.naver.com/aside^
 @@||nid.naver.com^
-@@||sp.naver.com^
-@@||s.search.naver.com^$domain=m.search.naver.com
 @@||nlog.naver.com^
-korean.dict.naver.com##dictbanner
-||*.nbms.naver.com^
-||lcs.naver.com^
-||service.whale.naver.com^
-||event.impression-neo.naver.com^
+@@||s.search.naver.com^$domain=m.search.naver.com
+@@||sp.naver.com^
 ! Naver Search Ads
 ||*.ad.naver.com^
+||*.nbms.naver.com^
 ||ad.*.naver.com^
 ||adcr.naver.com^
 ||adcreative.naver.com^
+||event.impression-neo.naver.com^
+||lcs.naver.com^
 ||nam.veta.naver.com^$app=com.nhn.android.search
 ||searchad.naver.com^
+||service.whale.naver.com^
 ||ssl.pstatic.net/melona/libs/*$document
-naver.com###header .header_inner:style(height: 100px !important;)
-naver.com###whale-banner
-naver.com##._ad.box
-naver.com##._banner_wrap
-naver.com##.ad_section
-naver.com##.banner_area
-naver.com##.banner_inner
-naver.com##.brand_new_ui.section.brand_search
-naver.com##.premium_carousel
-naver.com##[id="power_link_together_broad_section"]
-naver.com#@#div[class^="ad_"]
 naver.com/#@#div[class^="ad_"]
-naver.com###pcDetailBannerArea
-naver.com###whale-banner-bottom
+naver.com#@#div[class^="ad_"]
+naver.com##[id="power_link_together_broad_section"]
+naver.com##.premium_carousel
+naver.com##.brand_new_ui.section.brand_search
+naver.com##.banner_inner, .banner_area, .ad_section, ._ad.box
 naver.com##.api_subject_bx:has-text(브랜드)
+naver.com##._banner_wrap
+naver.com###whale-banner-bottom, #whale-banner
+naver.com###pcDetailBannerArea
+naver.com###header .header_inner:style(height: 100px !important;)
 ! m.naver
 naver.com#@#.type_ad
 m.naver.com###MM_na_topbanner
@@ -1915,20 +1910,17 @@ naver.com###MM_SEARCH_SHOP_LIVE
 naver.com###MM_search_todaynaver
 naver.com###timesquare
 naver.com##._MM_HOME_PROMOTION_PROMOTION
-naver.com##.comp_banner
+naver.com##.comp_banner, .gnb_banner
 naver.com##.csm_title_wrap
-naver.com##.gnb_banner
 naver.com##.gnb_pay
 naver.com##.id_comp_anniversary_banner
 naver.com##.id_comp_commemoration_banner.ISSUE-BANNER-AD
 naver.com##.id_comp_guarantee_banner
 naver.com##.id_comp_napp_banner
-naver.com##.id_cui_airsguide
-naver.com##.id_cui_banner_nextmain
+naver.com##.id_cui_airsguide, .id_cui_banner_nextmain
 naver.com##.link_search_banner
 naver.com##.link_service:has-text(AD)
-naver.com##.ly_change_newmain
-naver.com##.ly_promotion_popup
+naver.com##.ly_change_newmain, .ly_promotion_popup
 naver.com##.MM_CHANNEL_BOTTOM_BANNER
 naver.com##.MM_GIFT_FLICK_BANNER
 naver.com##.MM_NEWS_CHANNEL_PROMOTION_TOP_BANNER
@@ -1953,11 +1945,9 @@ pcmap.place.naver.com##.l__qc.no_margin.place_section
 ! news.naver, news
 news.naver.com##._da_banner
 news.naver.com##._MY_CHANNEL_OFFICE_WRAP
-news.naver.com##.ad_box
-news.naver.com##.col2_banner
+news.naver.com##.ad_box, .col2_banner, .promotion
 news.naver.com##.media_end_linked_more
 news.naver.com##.more_news2
-news.naver.com##.promotion
 ! nid.naver
 nid.naver.com##.banner_wrap
 ! notify.naver, 알림
@@ -1976,47 +1966,37 @@ section.blog.naver.com##.area_promotion
 @@||ipada.cafe.naver.com^
 @@||cafeptthumb-phinf.pstatic.net^$image,domain=cafe.naver.com
 ||cafeskthumb-phinf.pstatic.net/MjAyNjA1MDlfMjQ5/*$image,domain=cafe.naver.com
-cafe.naver.com##.ad_area.AsideAdvert
+cafe.naver.com#@#.ad_v2, .ad_v3
+cafe.naver.com##[data-linkdata*="brand.naver.com"]
+cafe.naver.com##[class$="_cafe_banner"]
 cafe.naver.com##.ArticleFormBanner
-cafe.naver.com##.aside_banner
-cafe.naver.com##.banner_inner
-cafe.naver.com##.botton.banner_add
-cafe.naver.com##.box_notice
-cafe.naver.com##.cafe_banner
 cafe.naver.com##.CafeAppBanner
 cafe.naver.com##.FormNoticeContent
-cafe.naver.com##.home_editors
-cafe.naver.com##.home_theme
+cafe.naver.com##.ad_area.AsideAdvert, .aside_banner, .banner_inner, .botton.banner_add, .cafe_banner, .nflea_banner
+cafe.naver.com##.box_notice
+cafe.naver.com##.home_editors, .home_theme
 cafe.naver.com##.link_area.AsideLink
 cafe.naver.com##.location.home_section
-cafe.naver.com##.nflea_banner
 cafe.naver.com##.notice_area.AsideNotice
-cafe.naver.com##.section_home_banner
-cafe.naver.com##.section_home_town
+cafe.naver.com##.section_home_banner, .section_home_town
 cafe.naver.com##.smart_bot_area.AsideSmartBot
-cafe.naver.com##[data-linkdata*="brand.naver.com"]
-cafe.naver.com#@#.ad_v2
-cafe.naver.com#@#.ad_v3
-cafe.naver.com##[class$="_cafe_banner"]
 m.cafe.naver.com###articleFeedList
+m.cafe.naver.com##.HomeFeedItem
 m.cafe.naver.com##.home_popular_articles
 m.cafe.naver.com##.home_recommend
-m.cafe.naver.com##.HomeFeedItem
 m.cafe.naver.com##[class^="_advertSlot"]
 m.cafe.naver.com##section:has-text(피드)
+
 ! comic.naver
 comic.naver.com###mflickAd
 comic.naver.com##.ads_sc
-comic.naver.com##.cont_app_banner
-comic.naver.com##.item_banner
+comic.naver.com##.cont_app_banner, .item_banner
 comic.naver.com$@$div[id="ppl_default_section"]
 ! map.naver, 지도
-map.naver.com##.notice_wrap
-map.naver.com##.ng-trigger-fadeInWrap.notice_wrap
-map.naver.com##.ng-trigger-promotionToggleEffect
 map.naver.com##around-contents-card
-map.naver.com##.promotion_wrap
 map.naver.com##[class^="StyledMapsBlogNotice"]
+map.naver.com##.promotion_wrap, .notice_wrap
+map.naver.com##.ng-trigger-promotionToggleEffect, .ng-trigger-fadeInWrap.notice_wrap
 ! pay.naver, 페이, com.nhnent.payapp
 ||cloud.toast.com^$app=com.nhnent.payapp
 ||new-m.pay.naver.com/api/timeline/v2/aitems
@@ -2027,19 +2007,19 @@ pay.naver.com##.commonBannerArea
 pay.naver.com##.flicking-viewport
 pay.naver.com##[class*="BigBanner"]
 pay.naver.com##[class*="pay-app-banner_article"]
+pay.naver.com##[class="PanelWrapper_area-panel__0_Wn_"]:has([title="광고"])
 pay.naver.com##[class^="BenefitCards"]
 pay.naver.com##[class^="CreditScoreAndLoanComparison"]
 pay.naver.com##[class^="FinanceMenu_item"]:nth-of-type(1)
 pay.naver.com##[class^="LoanBanner_article"]
 pay.naver.com##[class^="NpayDownloadButton-module"]
 pay.naver.com##[class^="PayService_banner"]
-pay.naver.com##[class^="shopping_section _shopping_aitems"]
 pay.naver.com##[class^="SkeletonBannerWrapper"]
 pay.naver.com##[class^="SmartChannel_article"]
 pay.naver.com##[class^="TitleMessage_desciption"]
+pay.naver.com##[class^="shopping_section _shopping_aitems"]
 pay.naver.com##[data-au="total.click_total"]
 pay.naver.com##[data-sentry-component="FlickingArea"]
-pay.naver.com##[class="PanelWrapper_area-panel__0_Wn_"]:has([title="광고"])
 ! stock.naver.com
 naver.com##[class^="BigBannerWrapper_article"]
 naver.com##[class^="NpayDownloadButton-module_article"]
@@ -2047,10 +2027,19 @@ naver.com##[class^="NpayDownloadButton-module_article"]
 m.shopping.naver.com##[data-shp-area-id="membanner"]
 shopping.naver.com###content > div:has(> [class^="kurly"])
 shopping.naver.com##.advertise
+shopping.naver.com##.vcontainer_item:has([data-shp-inventory="banner"])
 shopping.naver.com##[class*="_advertising_"]
+shopping.naver.com##[class*="advertising_banner"]
+shopping.naver.com##[class*="contentModuleWrapper_news_ad"]
 shopping.naver.com##[class*="forYouResponsive"]:has(> div [class="blind"])
 shopping.naver.com##[class*="myInformationResponsive_membership"]
 shopping.naver.com##[class*="shoppingHomeResponsive_today"]:has(> div [class^="titleResponsive_name"])
+shopping.naver.com##[class^="HomeMarketingEvent_card_section"]
+shopping.naver.com##[class^="HomeNaverMembership_membership_section"]
+shopping.naver.com##[class^="HomeRecommend_card_section"]
+shopping.naver.com##[class^="NPaySection_my_membership"]
+shopping.naver.com##[class^="OrderDeliverySection_recommend"]
+shopping.naver.com##[class^="RecommendSection_recommend_section"]
 shopping.naver.com##[class^="_marketingBanner_marketing_banner"]
 shopping.naver.com##[class^="_popupBanner_"]
 shopping.naver.com##[class^="_targetBanner_content"]
@@ -2068,40 +2057,33 @@ shopping.naver.com##[class^="fullWidthCompositeCardContainer"]:has-text(aitems)
 shopping.naver.com##[class^="fullWidthCompositeCardContainer"]:has-text(님을 위한)
 shopping.naver.com##[class^="homeBannerPc_home_banner"]
 shopping.naver.com##[class^="homeBannerResponsive_home_banner_responsive"]
+shopping.naver.com##[class^="homePageResponsive_banner"]
 shopping.naver.com##[class^="mallShortCut_brand_shortcut"]
 shopping.naver.com##[class^="membershipBanner_membership_banner"]
-shopping.naver.com##[class^="NPaySection_my_membership"]
-shopping.naver.com##[class^="OrderDeliverySection_recommend"]
+shopping.naver.com##[class^="membershipBenefitBlock_item"]:has([class^="advertisementTooltipButton"])
 shopping.naver.com##[class^="productCardResponsive_inner"]:has(> [data-shp-area="sapd.pd"])
 shopping.naver.com##[class^="productCardResponsive_inner"]:has(> [data-shp-contents-grp="ad"])
 shopping.naver.com##[class^="promotionResponsive_wrap_banner"]
 shopping.naver.com##[class^="recommendProductList_item"]:has(>div [class^="advertisement"])
-shopping.naver.com##[class^="RecommendSection_recommend_section"]
 shopping.naver.com##[class^="relationProducts_relation_products"]
 shopping.naver.com##[class^="shoppingHomeResponsive_banner"]
 shopping.naver.com##[class^="storePick-module_inner"]:has([class^="storePick-module_ad"])
 shopping.naver.com##[class^="targetBanner_link"]
 shopping.naver.com##[data-cy="card-section-card_section"] [href*="/festa/onsale/"]
+shopping.naver.com##[id="12-SHORTPICK"]
 shopping.naver.com##div[class^="card_section_card"]:has(> ._nlog_click)
 shopping.naver.com##div[class^="card_section_card"]:has(> [class^="todayBenefit"])
-shopping.naver.com##[class^="homePageResponsive_banner"]
-shopping.naver.com##[id="12-SHORTPICK"]
-shopping.naver.com##.vcontainer_item:has([data-shp-inventory="banner"])
-shopping.naver.com##[class*="contentModuleWrapper_news_ad"]
-shopping.naver.com##[class^="HomeNaverMembership_membership_section"]
-shopping.naver.com##[class^="HomeRecommend_card_section"]
-shopping.naver.com##[class^="HomeMarketingEvent_card_section"]
-shopping.naver.com##[class^="membershipBenefitBlock_item"]:has([class^="advertisementTooltipButton"])
-! chzzk
-||nng-phinf.pstatic.net/*.PNG/*_714x400.png$image
-||nng-phinf.pstatic.net/*/*_1500x240*.jpg$image
-||nng-phinf.pstatic.net/*/*_1500x240*.png$image
-chzzk.naver.com###live_end_banner
-chzzk.naver.com##[class^="live_chatting_input_discount"]
-chzzk.naver.com##[class^="loungehome_event_popup_main"]
-chzzk.naver.com##[class^="popup_dimmed"]
-chzzk.naver.com##[class^="skin_container__"]
-chzzk.naver.com##[class^="top_banner"]
+! smartstore.naver
+orders.pay.naver.com##[class^="OrderDetailPointBanner_article"]
+orders.pay.naver.com##[class^="PanelWrapper_article"]:has([class^="AiTEMSTitle"])
+orders.pay.naver.com##[class^="PromotionBanner"]
+orders.pay.naver.com##[class^="ResultAccumulatePoint_area-banner"]
+smartstore.naver.com##[alt^="멤버십_제너럴소재"]
+smartstore.naver.com##[class*="banner"]
+smartstore.naver.com##[data-shp-area-id="externalbanner"]
+smartstore.naver.com##[data-shp-area-id="memboxbnfjoin"]
+smartstore.naver.com##[data-shp-inventory="banner"]
+smartstore.naver.com##fieldset > div > div > div > ul > div
 ! talks.naver.com
 talk.naver.com##._marketingMessage
 talk.naver.com##li.menu_item:nth-of-type(2)
@@ -2116,18 +2098,6 @@ talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(7)
 talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(8)
 talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(9)
 talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(10)
-! smartstore.naver
-orders.pay.naver.com##[class^="OrderDetailPointBanner_article"]
-orders.pay.naver.com##[class^="PromotionBanner"]
-orders.pay.naver.com##[class^="ResultAccumulatePoint_area-banner"]
-orders.pay.naver.com##[class^="PanelWrapper_article"]:has([class^="AiTEMSTitle"])
-shopping.naver.com##[class*="advertising_banner"]
-smartstore.naver.com##[alt^="멤버십_제너럴소재"]
-smartstore.naver.com##[class*="banner"]
-smartstore.naver.com##[data-shp-area-id="externalbanner"]
-smartstore.naver.com##[data-shp-area-id="memboxbnfjoin"]
-smartstore.naver.com##[data-shp-inventory="banner"]
-smartstore.naver.com##fieldset > div > div > div > ul > div
 ! mycar.naver
 mycar.naver.com##div[class^="FeedManagement_advertisement"]
 mycar.naver.com##a[class^="Banner_article"]
@@ -2137,13 +2107,23 @@ mycar.naver.com##[class^="AgreementLayer_content"]
 booking.naver.com##.banner_area
 booking.naver.com##.pay_guide_area
 booking.naver.com##[class^="PlusMembership_root"]
+! chzzk
+||nng-phinf.pstatic.net/*/*_1500x240*.png$image
+||nng-phinf.pstatic.net/*/*_1500x240*.jpg$image
+||nng-phinf.pstatic.net/*.PNG/*_714x400.png$image
+chzzk.naver.com##[class^="top_banner"]
+chzzk.naver.com##[class^="skin_container__"]
+chzzk.naver.com##[class^="popup_dimmed"]
+chzzk.naver.com##[class^="loungehome_event_popup_main"]
+chzzk.naver.com##[class^="live_chatting_input_discount"]
+chzzk.naver.com###live_end_banner
 ! naver etc
 ||campaign-cdn.pstatic.net/filemanager/static/404error^
-m-campaign.naver.com##.banner_area.swiper
-media.naver.com##.channel_add_wrap
-premium.naver.com##.bottom_layer
 tv.naver.com##[class^="index_banner_list"]
+premium.naver.com##.bottom_layer
+media.naver.com##.channel_add_wrap
 m.entertain.naver.com##[class^="AsideBanner"]
+m-campaign.naver.com##.banner_area.swiper
 land.naver.com###_CastContainer
 
 ! - pandarank
