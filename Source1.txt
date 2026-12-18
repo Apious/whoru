@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1213.1
+! Version: 2026.1218.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -1881,7 +1881,6 @@ naver.com##[id="power_link_together_broad_section"]
 naver.com#@#div[class^="ad_"]
 naver.com/#@#div[class^="ad_"]
 naver.com###pcDetailBannerArea
-naver.com##div > div > div > div > div:has-text(웨일)
 naver.com###whale-banner-bottom
 naver.com##.api_subject_bx:has-text(브랜드)
 ! m.naver
@@ -2089,6 +2088,10 @@ shopping.naver.com##[class^="homePageResponsive_banner"]
 shopping.naver.com##[id="12-SHORTPICK"]
 shopping.naver.com##.vcontainer_item:has([data-shp-inventory="banner"])
 shopping.naver.com##[class*="contentModuleWrapper_news_ad"]
+shopping.naver.com##[class^="HomeNaverMembership_membership_section"]
+shopping.naver.com##[class^="HomeRecommend_card_section"]
+shopping.naver.com##[class^="HomeMarketingEvent_card_section"]
+shopping.naver.com##[class^="membershipBenefitBlock_item"]:has([class^="advertisementTooltipButton"])
 ! chzzk
 ||nng-phinf.pstatic.net/*.PNG/*_714x400.png$image
 ||nng-phinf.pstatic.net/*/*_1500x240*.jpg$image
@@ -2117,6 +2120,7 @@ talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(10)
 orders.pay.naver.com##[class^="OrderDetailPointBanner_article"]
 orders.pay.naver.com##[class^="PromotionBanner"]
 orders.pay.naver.com##[class^="ResultAccumulatePoint_area-banner"]
+orders.pay.naver.com##[class^="PanelWrapper_article"]:has([class^="AiTEMSTitle"])
 shopping.naver.com##[class*="advertising_banner"]
 smartstore.naver.com##[alt^="멤버십_제너럴소재"]
 smartstore.naver.com##[class*="banner"]
@@ -3033,7 +3037,7 @@ aniwolf.com##.bcontainer
 ! 기타
 anilife.app##.sm\:grid-cols-2
 
-! - WebToon / 웹툰 // 2026-09
+! - WebToon / 웹툰 // 2026-12
 ! webtoon logo
 ||tkr*.com/img/*logo*
 ||toonkor*.*/*/*logo*
@@ -3127,6 +3131,7 @@ asurascans.us###sticky-ads
 webtoonguide.com##.realtime-rank-section
 webcomicsapp.com##.icon-bonus
 mangahub.me##[id^="popover"]
+comix.st##.home-banner
 
 ! - 주소, 링크
 ! cokjuso.com, 콕주소
