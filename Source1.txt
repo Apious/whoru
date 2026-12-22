@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1218.1
+! Version: 2026.1222.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -358,11 +358,16 @@ gamemeca.com##.event-right
 gamemeca.com##.content-top-add
 ! etc, 기타
 game8.co##[class^="mv-ad"]
-
-! - Game, deltaforce
+! deltaforce
 playdeltaforce.com###onetrust-banner-sdk
 levelinfinite.com###onetrust-banner-sdk
 pass.levelinfinite.com###onetrust-banner-sdk
+! codmunity.gg
+codmunity.gg##.cm-gcb, .sf-top
+codmunity.gg##[class^="cm-ad"]
+codmunity.gg##.adp-open
+codmunity.gg##[class^="cm-download"]
+
 
 ! - iq.com
 @@||fundingchoicesmessages.google.com^$script,domain=www.iq.com
@@ -1254,6 +1259,7 @@ newspic.kr##.banner_view
 openads.co.kr##.adBanner
 sisajournal-e.com##[class*="cover-banner"]
 sportsworldi.com##[src*="ads"]
+sportsworldi.com###a-right-scroll-start:style(height:unset !important;)
 spotvnews.co.kr##.top_banner
 sundaynewsusa.com##.td-is-sticky.td-pb-span4.tdc-column.vc_column_container.wpb_column.tdi_121.vc_column
 tvreport.co.kr##.adsbygoogle
@@ -1878,6 +1884,8 @@ naver.com##._banner_wrap
 naver.com###whale-banner-bottom, #whale-banner
 naver.com###pcDetailBannerArea
 naver.com###header .header_inner:style(height: 100px !important;)
+naver.com##[id^="ad_premium"]
+naver.com##.ad_area
 ! m.naver
 naver.com#@#.type_ad
 m.naver.com###MM_na_topbanner
@@ -2073,6 +2081,7 @@ shopping.naver.com##[data-cy="card-section-card_section"] [href*="/festa/onsale/
 shopping.naver.com##[id="12-SHORTPICK"]
 shopping.naver.com##div[class^="card_section_card"]:has(> ._nlog_click)
 shopping.naver.com##div[class^="card_section_card"]:has(> [class^="todayBenefit"])
+shopping.naver.com##[class^="BannerItemGroup-module_banner"]
 ! smartstore.naver
 orders.pay.naver.com##[class^="OrderDetailPointBanner_article"]
 orders.pay.naver.com##[class^="PanelWrapper_article"]:has([class^="AiTEMSTitle"])
@@ -2152,6 +2161,7 @@ issuefeed.dcinside.com##.body-ad
 issuefeed.dcinside.com##[class*="page_content-sticky-bottom"]
 issuefeed.dcinside.com##[class^="se-text-paragraph"]:has-text(?)
 issuefeed.dcinside.com##div > a > [src^="https://static"]
+issuefeed.dcinside.com##[title="advertisement"]
 ! ilbe
 ilbe.com###wrap [id*="banner"]
 ilbe.com###wrap [class*="banner"]
@@ -2333,6 +2343,7 @@ upfiles.app##fieldset
 @@||centratag.com^$domain=upfilesgo.com
 @@||adsboosters.xyz^$domain=upfilesgo.com
 @@||cleverwebserver.com^$domain=upfilesgo.com
+||adservice.google.com^$domain=upfilesgo.com
 ! upfion
 upfion.com##.faqs
 upfion.com##fieldset
@@ -2376,6 +2387,7 @@ modsfire.com##.inf-down
 modsfire.com##[class^="disc-tabbing"]
 modsfire.com##.download-wrp
 modsfire.com##mf-offer
+modsfire.com##.home-sec > section > div:style(margin-top: unset !important;)
 ! cloudfam
 cloudfam.io###cf-system-notice
 cloudfam.io##.cf-premium-upsell
@@ -2392,8 +2404,6 @@ flash.getpczone.com##+js(nano-stb)
 frdl.to##+js(nano-stb)
 gigafile.nu###geniee_overlay_outer
 intoupload.net##.banneradshome
-katfile.com##.notranslate
-katfile.com#@#+js(addEventListener-defuser, click, , elements, a#dlink)
 magicly.lat###adblock-overlay
 mega4upload.net##[href*="aliexpress.com"]
 mega4upload.net##+js(nowoif)
@@ -2609,6 +2619,9 @@ a2zapk.dev,a2zapk.co,a2zapk.io#@#[id^="div-gpt-ad"]:not([style^="width: 1px; hei
 a2zapk.dev,a2zapk.co,a2zapk.io#@#div[id^="div-gpt-"]:not([style^="width: 1px; height: 1px; position: absolute; left: -10000px; top: -"]):not([style="pointer-events: none; height: 1px; width: 0px; opacity: 0; visibility: hidden; position: fixed; bottom: 0px;"])
 a2zapk.dev,a2zapk.co,a2zapk.io,rtxkeeda.com###alert
 a2zapk.dev,a2zapk.co,a2zapk.io,rtxkeeda.com###modalpop
+a2zapk.dev##[href^="https://katfile.com"]
+a2zapk.dev##[href^="https://uploady.io"]
+a2zapk.dev##[href^="https://www.up-4ever.net"]
 ! liteapks.com
 liteapks.com##.warning-box
 liteapks.com##[id^="ad-unit"]
