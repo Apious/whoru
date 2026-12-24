@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1222.1
+! Version: 2026.1224.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -1207,6 +1207,12 @@ ikld.kr##[id$="Banner"]
 busan.com##[class$="_ad"]
 busan.com##[id^="div-gpt-ad"]
 busan.com##div.banner_img
+busan.com##div.line
+busan.com###container > div[class^="h"]
+busan.com##.aside div[class^="h"]
+busan.com##.section div[class^="h"]
+busan.com##[class$="_ad"]
+busan.com##.article_view > [id^="div-gpt-ad"]
 ! munhwa, 문화일보
 munhwa.com##.top-banner-area
 munhwa.com##.horizon-ad
@@ -1301,6 +1307,7 @@ amazing.today##[class^="absolute"]:has(> [href^="https://smartstore"])
 ! - 쇼핑몰 / Tmon, Coupang, CooCha, Aliexpress, WemakePrice, Gmarket, Auction, SSG, interpark, LotteON, 11st, tdeal(T딜), shein
 cjone.com##.login_slideBanner
 ! aliexpress
+aliexpress.com###mobile-download
 aliexpress.com##[id$="float-banner"]
 aliexpress.com##[class$="poplayer-modal"]
 aliexpress.com##.signBannerContainer
@@ -1360,6 +1367,7 @@ mc.coupang.com##.iRlyIl
 mc.coupang.com##.keen-slider
 mc.coupang.com##.mclp-wow-card-nudge-new
 mc.coupang.com#@##__next > div > div:has-text("광고")
+coupang.com##.fw-overflow-hidden > div:has-text(브랜드)
 ! 퀘이사존, quasarzone
 quasarzone.com##[id^="banner-"]
 quasarzone.com##[class^="banner-"]
@@ -1970,7 +1978,7 @@ blog.naver.com##[id="floating_inf"]
 m.blog.naver.com###BANNER_ONE
 m.blog.naver.com##[class^="banner_wrap"]
 section.blog.naver.com##.area_promotion
-! cafe.naver, 까페, m.cafe.naver
+! cafe.naver, 네이버카페
 @@||ipada.cafe.naver.com^
 @@||cafeptthumb-phinf.pstatic.net^$image,domain=cafe.naver.com
 ||cafeskthumb-phinf.pstatic.net/MjAyNjA1MDlfMjQ5/*$image,domain=cafe.naver.com
@@ -1988,13 +1996,17 @@ cafe.naver.com##.location.home_section
 cafe.naver.com##.notice_area.AsideNotice
 cafe.naver.com##.section_home_banner, .section_home_town
 cafe.naver.com##.smart_bot_area.AsideSmartBot
+cafe.naver.com##iframe#cafe_sdk_tgtLREC
+cafe.naver.com##iframe[title="광고"]
+cafe.naver.com##[data-nlog-params*="\"is_ad\":true"]
+cafe.naver.com##div.AdvertArea:style(display: none !important; height: 0 !important; margin: 0 !important; padding: 0 !important;)
+! cafe.naver mobile
 m.cafe.naver.com###articleFeedList
 m.cafe.naver.com##.HomeFeedItem
 m.cafe.naver.com##.home_popular_articles
 m.cafe.naver.com##.home_recommend
 m.cafe.naver.com##[class^="_advertSlot"]
 m.cafe.naver.com##section:has-text(피드)
-
 ! comic.naver
 comic.naver.com###mflickAd
 comic.naver.com##.ads_sc
@@ -2162,10 +2174,26 @@ issuefeed.dcinside.com##[class*="page_content-sticky-bottom"]
 issuefeed.dcinside.com##[class^="se-text-paragraph"]:has-text(?)
 issuefeed.dcinside.com##div > a > [src^="https://static"]
 issuefeed.dcinside.com##[title="advertisement"]
+! fmkorea
+fmkorea.com##.fmad_naver_power_link
+fmkorea.com##.fmad_wrapper
+fmkorea.com##[id^="banner"]
+fmkorea.com##[class$="_ad"]
+fmkorea.com##.padding iframe[name^="fmad"]
+fmkorea.com##iframe[title="광고"]
+fmkorea.com##iframe[src*="loader.fmkorea.com/_loader/loader.php"]
+fmkorea.com##.fm_read_vote_sq
+fmkorea.com##div[style*="margin:-5px 0 5px"] > .fm_read_vote_row
+/fmad/*
+! dogdrip
+dogdrip.net##[class^="ddnad"]
+dogdrip.net##span:has(iframe[src*="css-load.com"])
+dogdrip.net##li.webzine:has([href^="https://ader"])
 ! ilbe
 ilbe.com###wrap [id*="banner"]
 ilbe.com###wrap [class*="banner"]
 ilbe.com##.board-body [id*="ad"]
+
 ! i-boss
 i-boss.co.kr##[class$="-bn"]
 i-boss.co.kr###topAd
@@ -2179,10 +2207,6 @@ ppomppu.co.kr##.topSub-nav
 ppomppu.co.kr##[href^="https://s.ppomppu.co.kr/"]
 ppomppu.co.kr##.container > div > div:has([class^="ad_"])
 ppomppu.co.kr##.ad_container
-! fmkorea
-fmkorea.com##.fmad_naver_power_link
-fmkorea.com##.fmad_wrapper
-/fmad/*
 ! ruliweb
 ruliweb.com###board_read > .content_wrapper > div:has(> [id^="ad_"])
 ruliweb.com##.ad
@@ -3400,6 +3424,7 @@ javtiful.com##.video-card--partner.video-card
 x.com#@#+js(json-prune, data.*.home_timeline_urt.instructions.*.entries.[-].content.content.*.advertiser_results data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.content.*.advertiser_results data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.content.*.advertiser_results)
 
 ! - 기타 예외
+@@/^https:\/\/[0-9a-z]{6,12}\.(?:com|de|in)(?:\/[a-z]{2,10}){1,3}(?:\?id=\d+)?$\/$script,xhr,3p,match-case,from=~edu|~gov,to=com|de|in,ipaddress=\/^64\.120\.116\.15[34]$/
 @@||febbox.com^
 @@||account.proton.me/api/feature/v2/frontend/client/metrics
 @@||pagetual.hoothin.com^
