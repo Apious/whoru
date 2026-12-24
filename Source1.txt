@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1224.1
+! Version: 2026.1224.2
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -1881,136 +1881,86 @@ gemini.google.com##.capabilities-disclaimer
 ||searchad.naver.com^
 ||service.whale.naver.com^
 ||ssl.pstatic.net/melona/libs/*$document
-naver.com/#@#div[class^="ad_"]
-naver.com#@#div[class^="ad_"]
+naver.com/#@#div[class^="ad_"],div[class^="ad_"]
 naver.com##[id="power_link_together_broad_section"]
 naver.com##.premium_carousel
 naver.com##.brand_new_ui.section.brand_search
-naver.com##.banner_inner, .banner_area, .ad_section, ._ad.box
+naver.com##._banner_wrap,.banner_inner,.banner_area,.ad_section,._ad.box
 naver.com##.api_subject_bx:has-text(브랜드)
-naver.com##._banner_wrap
-naver.com###whale-banner-bottom, #whale-banner
-naver.com###pcDetailBannerArea
+naver.com###whale-banner-bottom,#whale-banner,#pcDetailBannerArea
 naver.com###header .header_inner:style(height: 100px !important;)
-naver.com##[id^="ad_premium"]
-naver.com##.ad_area
+naver.com##[id^="ad_premium"],.ad_area
+naver.com##[id$=LREC],[title="광고"],[data-nlog-area="ad_banner"]
+naver.com##[class^=Layout-module__banner_area]
 ! m.naver
 naver.com#@#.type_ad
 m.naver.com###MM_na_topbanner
-m.naver.com##._MM_SEARCH_AD
-m.naver.com##._MM_VIDEO_PREVIEW_WRAP.comp_shortform_new
-m.naver.com##.comp_banner_feed
-m.naver.com##.id_comp_shorts_banner
+m.naver.com##._MM_SEARCH_AD,#HOME_AD
+m.naver.com##._MM_VIDEO_PREVIEW_WRAP.comp_shortform_new,.id_comp_shorts_banner,.ss_shortcut_item:has([class$="_ad"]),[data-insp-card-exp-key="search-clip-review"],[data-floor-code="POPULARITY_SHORTCLIP"],[data-shp-nlog-filter="쇼핑라이브"],[data-floor-code="LIVE_BENEFIT"],[data-block-type="SHOPPING-LIVE-SHORTCLIP-BLOCK"],[data-block-type="SHOPPING-VERTICAL-BLOCK"],[data-block-type="BRAND-SHORTCLIP-BLOCK"],[data-nlog-area$="feed.clip_ranking"]
+m.naver.com##.comp_banner_feed,div.id_comp_home_feed,[data-home-feed-id="special-issue"]
 m.naver.com##.sch_logo_container:style(margin-bottom: 0px !important;)
-m.naver.com##[data-home-feed-id="special-issue"]
-m.naver.com##[data-insp-card-exp-key="search-clip-review"]
-m.naver.com##div.id_comp_home_feed
-m.naver.com###HOME_AD
-m.naver.com##.ss_shortcut_item:has([class$="_ad"])
-m.naver.com##[data-floor-code="POPULARITY_SHORTCLIP"]
-m.naver.com##[data-shp-nlog-filter="쇼핑라이브"]
-m.naver.com##[data-floor-code="LIVE_BENEFIT"]
-m.naver.com##[data-block-type="SHOPPING-LIVE-SHORTCLIP-BLOCK"]
-m.naver.com##[data-block-type="BRAND-SHORTCLIP-BLOCK"]
-m.naver.com##[data-nlog-area$="feed.ad"]
-m.naver.com##[data-nlog-area$="feed.clip_ranking"]
-m.naver.com##[data-nlog-area$="feed.feed_card"]
-m.naver.com##[class$="id_comp_banner"]
-m.naver.com##[data-floor-code="AD"]
-m.naver.com##[data-block-type="SHOPPING-VERTICAL-BLOCK"]
+m.naver.com##[data-nlog-area$="feed.ad"],[data-nlog-area$="feed.feed_card"],[class$="id_comp_banner"],[data-floor-code="AD"]
 m.naver.com##.grid1:has(> [class$="comp_commerce"])
 m.naver.com##.brick-vowel > [data-block-type*="FLICKING"]
-naver.com###ad_timeboard
-naver.com###MM_SEARCH_NOW
-naver.com###MM_SEARCH_SHOP_LIVE
+naver.com###ad_timeboard,#timesquare
+naver.com###MM_SEARCH_NOW,#MM_SEARCH_SHOP_LIVE
 naver.com###MM_search_todaynaver
-naver.com###timesquare
 naver.com##._MM_HOME_PROMOTION_PROMOTION
-naver.com##.comp_banner, .gnb_banner
+naver.com##.comp_banner,.gnb_banner
 naver.com##.csm_title_wrap
 naver.com##.gnb_pay
-naver.com##.id_comp_anniversary_banner
-naver.com##.id_comp_commemoration_banner.ISSUE-BANNER-AD
-naver.com##.id_comp_guarantee_banner
-naver.com##.id_comp_napp_banner
+naver.com##.id_comp_anniversary_banner,.id_comp_commemoration_banner.ISSUE-BANNER-AD,.id_comp_guarantee_banner,.id_comp_napp_banner,
 naver.com##.id_cui_airsguide, .id_cui_banner_nextmain
-naver.com##.link_search_banner
-naver.com##.link_service:has-text(AD)
-naver.com##.ly_change_newmain, .ly_promotion_popup
-naver.com##.MM_CHANNEL_BOTTOM_BANNER
-naver.com##.MM_GIFT_FLICK_BANNER
-naver.com##.MM_NEWS_CHANNEL_PROMOTION_TOP_BANNER
+naver.com##.link_search_banner,.link_service:has-text(AD)
+naver.com##.ly_change_newmain,.ly_promotion_popup
+naver.com##.MM_CHANNEL_BOTTOM_BANNER,.MM_GIFT_FLICK_BANNER,.MM_NEWS_CHANNEL_PROMOTION_TOP_BANNER
 naver.com##.nplus_wrap
 naver.com##.st_show._tutorial_wrap.section_tutorial
 naver.com##.type_load
 naver.com##[class="link_headline"]:has(> [alt^="[광고]"])
 ! m.place.naver.com
-m.place.naver.com###feed_tab_top_ad
-m.place.naver.com###home_tab_top_ad
-m.place.naver.com###place_tab_top_ad
-m.place.naver.com###review_tab_top_ad
-m.place.naver.com###timeline_detail_ad
-m.place.naver.com###visit_tab_top_ad
+m.place.naver.com###feed_tab_top_ad,#home_tab_top_ad,#place_tab_top_ad,#review_tab_top_ad,#timeline_detail_ad,#visit_tab_top_ad
 m.place.naver.com##.no_margin.place_section > ul > li:has( > div > div > a > .place_blind)
-m.place.naver.com##[id^="FEED_TAB"]
-m.place.naver.com##[id^="REVIEW_PLACE_END"]
-m.place.naver.com##[id^="VISIT_TAB"]
+m.place.naver.com##[id^="FEED_TAB"],[id^="REVIEW_PLACE_END"],[id^="VISIT_TAB"]
 m.place.naver.com##div:has( > div[class] > div[class] > button > img)
 m.place.naver.com##div[class^="ptr"] > div > div > div > div > div > button > img[src]
 pcmap.place.naver.com##.l__qc.no_margin.place_section
 ! news.naver, news
-news.naver.com##._da_banner
 news.naver.com##._MY_CHANNEL_OFFICE_WRAP
-news.naver.com##.ad_box, .col2_banner, .promotion
+news.naver.com##.ad_box,.col2_banner,.promotion,._da_banner
 news.naver.com##.media_end_linked_more
 news.naver.com##.more_news2
 ! nid.naver
 nid.naver.com##.banner_wrap
 ! notify.naver, 알림
-notify.naver.com##.banner
-notify.naver.com##.native_scroll
-m.notify.naver.com##div.grid > .comp_benefit.comp_card
-m.notify.naver.com##.banner_card
+notify.naver.com##.banner,.banner_card,.native_scroll
+notify.naver.com##div.grid > .comp_benefit.comp_card
 ! blog.naver, 블로그
 @@||m.blog.naver.com^$popup
-blog.naver.com##.btm_banner
+blog.naver.com##.btm_banner,#BANNER_ONE,[class^="banner_wrap"]
 blog.naver.com##[id="floating_inf"]
-m.blog.naver.com###BANNER_ONE
-m.blog.naver.com##[class^="banner_wrap"]
 section.blog.naver.com##.area_promotion
 ! cafe.naver, 네이버카페
 @@||ipada.cafe.naver.com^
 @@||cafeptthumb-phinf.pstatic.net^$image,domain=cafe.naver.com
 ||cafeskthumb-phinf.pstatic.net/MjAyNjA1MDlfMjQ5/*$image,domain=cafe.naver.com
-cafe.naver.com#@#.ad_v2, .ad_v3
+cafe.naver.com#@#.ad_v2,.ad_v3
 cafe.naver.com##[data-linkdata*="brand.naver.com"]
-cafe.naver.com##[class$="_cafe_banner"]
-cafe.naver.com##.ArticleFormBanner
-cafe.naver.com##.CafeAppBanner
-cafe.naver.com##.FormNoticeContent
-cafe.naver.com##.ad_area.AsideAdvert, .aside_banner, .banner_inner, .botton.banner_add, .cafe_banner, .nflea_banner
-cafe.naver.com##.box_notice
-cafe.naver.com##.home_editors, .home_theme
+cafe.naver.com##[class$="_cafe_banner"],.ArticleFormBanner,.CafeAppBanner,.ad_area.AsideAdvert,.aside_banner,.banner_inner,.botton.banner_add,.cafe_banner,.nflea_banner,.section_home_banner
+cafe.naver.com##.FormNoticeContent,.box_notice,.notice_area.AsideNotice
+cafe.naver.com##.home_editors,.home_theme,.location.home_section,.section_home_town
 cafe.naver.com##.link_area.AsideLink
-cafe.naver.com##.location.home_section
-cafe.naver.com##.notice_area.AsideNotice
-cafe.naver.com##.section_home_banner, .section_home_town
 cafe.naver.com##.smart_bot_area.AsideSmartBot
-cafe.naver.com##iframe#cafe_sdk_tgtLREC
-cafe.naver.com##iframe[title="광고"]
-cafe.naver.com##[data-nlog-params*="\"is_ad\":true"]
+cafe.naver.com##iframe#cafe_sdk_tgtLREC,iframe[title="광고"],[data-nlog-params*="\"is_ad\":true"]
 cafe.naver.com##div.AdvertArea:style(display: none !important; height: 0 !important; margin: 0 !important; padding: 0 !important;)
 ! cafe.naver mobile
 m.cafe.naver.com###articleFeedList
-m.cafe.naver.com##.HomeFeedItem
-m.cafe.naver.com##.home_popular_articles
-m.cafe.naver.com##.home_recommend
+m.cafe.naver.com##.HomeFeedItem,.home_popular_articles,.home_recommend
 m.cafe.naver.com##[class^="_advertSlot"]
 m.cafe.naver.com##section:has-text(피드)
 ! comic.naver
 comic.naver.com###mflickAd
-comic.naver.com##.ads_sc
-comic.naver.com##.cont_app_banner, .item_banner
+comic.naver.com##.ads_sc,.cont_app_banner,.item_banner
 comic.naver.com$@$div[id="ppl_default_section"]
 ! map.naver, 지도
 map.naver.com##around-contents-card
@@ -2022,122 +1972,73 @@ map.naver.com##.ng-trigger-promotionToggleEffect, .ng-trigger-fadeInWrap.notice_
 ||new-m.pay.naver.com/api/timeline/v2/aitems
 ||su5.ahnlab.com^$app=com.nhnent.payapp
 pay.naver.com###pc_pay_paymenthistory
-pay.naver.com##.area_recommend_ad
-pay.naver.com##.commonBannerArea
 pay.naver.com##.flicking-viewport
-pay.naver.com##[class*="BigBanner"]
-pay.naver.com##[class*="pay-app-banner_article"]
+pay.naver.com##.area_recommend_ad,.commonBannerArea,[class*="BigBanner"],[class*="pay-app-banner_article"],[class^="LoanBanner_article"]
 pay.naver.com##[class="PanelWrapper_area-panel__0_Wn_"]:has([title="광고"])
-pay.naver.com##[class^="BenefitCards"]
-pay.naver.com##[class^="CreditScoreAndLoanComparison"]
+pay.naver.com##[class^="BenefitCards"],[class^="CreditScoreAndLoanComparison"]
 pay.naver.com##[class^="FinanceMenu_item"]:nth-of-type(1)
-pay.naver.com##[class^="LoanBanner_article"]
-pay.naver.com##[class^="NpayDownloadButton-module"]
-pay.naver.com##[class^="PayService_banner"]
-pay.naver.com##[class^="SkeletonBannerWrapper"]
-pay.naver.com##[class^="SmartChannel_article"]
-pay.naver.com##[class^="TitleMessage_desciption"]
+pay.naver.com##[class^="NpayDownloadButton-module"],[class^="PayService_banner"],[class^="SkeletonBannerWrapper"]
+pay.naver.com##[class^="SmartChannel_article"],[class^="TitleMessage_desciption"]
 pay.naver.com##[class^="shopping_section _shopping_aitems"]
 pay.naver.com##[data-au="total.click_total"]
 pay.naver.com##[data-sentry-component="FlickingArea"]
 ! stock.naver.com
-naver.com##[class^="BigBannerWrapper_article"]
-naver.com##[class^="NpayDownloadButton-module_article"]
+naver.com##[class^="BigBannerWrapper_article"],[class^="NpayDownloadButton-module_article"]
 ! shopping.naver, 네이버쇼핑
 m.shopping.naver.com##[data-shp-area-id="membanner"]
 shopping.naver.com###content > div:has(> [class^="kurly"])
 shopping.naver.com##.advertise
-shopping.naver.com##.vcontainer_item:has([data-shp-inventory="banner"])
-shopping.naver.com##[class*="_advertising_"]
-shopping.naver.com##[class*="advertising_banner"]
-shopping.naver.com##[class*="contentModuleWrapper_news_ad"]
+shopping.naver.com##.vcontainer_item:has([data-shp-inventory="banner"]),[class*="_advertising_"],[class*="advertising_banner"],[class*="contentModuleWrapper_news_ad"]
+shopping.naver.com##[class^="_marketingBanner_marketing_banner"],[class^="_popupBanner_"],[class^="_targetBanner_content"],[class^="_targetBanner_link"]
 shopping.naver.com##[class*="forYouResponsive"]:has(> div [class="blind"])
-shopping.naver.com##[class*="myInformationResponsive_membership"]
 shopping.naver.com##[class*="shoppingHomeResponsive_today"]:has(> div [class^="titleResponsive_name"])
 shopping.naver.com##[class^="HomeMarketingEvent_card_section"]
-shopping.naver.com##[class^="HomeNaverMembership_membership_section"]
-shopping.naver.com##[class^="HomeRecommend_card_section"]
+shopping.naver.com##[class*="myInformationResponsive_membership"],[class^="HomeNaverMembership_membership_section"]
 shopping.naver.com##[class^="NPaySection_my_membership"]
-shopping.naver.com##[class^="OrderDeliverySection_recommend"]
-shopping.naver.com##[class^="RecommendSection_recommend_section"]
-shopping.naver.com##[class^="_marketingBanner_marketing_banner"]
-shopping.naver.com##[class^="_popupBanner_"]
-shopping.naver.com##[class^="_targetBanner_content"]
-shopping.naver.com##[class^="_targetBanner_link"]
+shopping.naver.com##[class^="HomeRecommend_card_section"],[class^="OrderDeliverySection_recommend"],[class^="RecommendSection_recommend_section"]
 shopping.naver.com##[class^="_todayBenefit_mobile_today_benefit"]
 shopping.naver.com##[class^="adProduct_item"]
 shopping.naver.com##[class^="basicProductCard_basic_product_card"]:has(> [href^="https://adcr.naver.com"])
 shopping.naver.com##[class^="brandCRMBlock"]:has-text(님을 위한)
-shopping.naver.com##[class^="card_promotion"]
+shopping.naver.com##[class^="card_promotion"],[class^="crmPromotionCardResponsive_crm_promotion_card_responsive"]
 shopping.naver.com##[class^="compositeCardContainer_composite_card_container"]:has-text(광고)
 shopping.naver.com##[class^="couponResponsive_coupon"]
-shopping.naver.com##[class^="crmPromotionCardResponsive_crm_promotion_card_responsive"]
 shopping.naver.com##[class^="discoveryFeedItemResponsive_wide_module"]
 shopping.naver.com##[class^="fullWidthCompositeCardContainer"]:has-text(aitems)
 shopping.naver.com##[class^="fullWidthCompositeCardContainer"]:has-text(님을 위한)
-shopping.naver.com##[class^="homeBannerPc_home_banner"]
-shopping.naver.com##[class^="homeBannerResponsive_home_banner_responsive"]
-shopping.naver.com##[class^="homePageResponsive_banner"]
+shopping.naver.com##[class^="homeBannerPc_home_banner"],[class^="homeBannerResponsive_home_banner_responsive"],[class^="homePageResponsive_banner"],[class^="membershipBanner_membership_banner"],[class^="promotionResponsive_wrap_banner"],[class^="shoppingHomeResponsive_banner"],[class^="targetBanner_link"],[class^="BannerItemGroup-module_banner"]
 shopping.naver.com##[class^="mallShortCut_brand_shortcut"]
-shopping.naver.com##[class^="membershipBanner_membership_banner"]
 shopping.naver.com##[class^="membershipBenefitBlock_item"]:has([class^="advertisementTooltipButton"])
 shopping.naver.com##[class^="productCardResponsive_inner"]:has(> [data-shp-area="sapd.pd"])
 shopping.naver.com##[class^="productCardResponsive_inner"]:has(> [data-shp-contents-grp="ad"])
-shopping.naver.com##[class^="promotionResponsive_wrap_banner"]
 shopping.naver.com##[class^="recommendProductList_item"]:has(>div [class^="advertisement"])
 shopping.naver.com##[class^="relationProducts_relation_products"]
-shopping.naver.com##[class^="shoppingHomeResponsive_banner"]
 shopping.naver.com##[class^="storePick-module_inner"]:has([class^="storePick-module_ad"])
-shopping.naver.com##[class^="targetBanner_link"]
 shopping.naver.com##[data-cy="card-section-card_section"] [href*="/festa/onsale/"]
 shopping.naver.com##[id="12-SHORTPICK"]
 shopping.naver.com##div[class^="card_section_card"]:has(> ._nlog_click)
 shopping.naver.com##div[class^="card_section_card"]:has(> [class^="todayBenefit"])
-shopping.naver.com##[class^="BannerItemGroup-module_banner"]
 ! smartstore.naver
-orders.pay.naver.com##[class^="OrderDetailPointBanner_article"]
+orders.pay.naver.com##[class*="banner"],[class^="OrderDetailPointBanner_article"],[class^="PromotionBanner"],[class^="ResultAccumulatePoint_area-banner"]
 orders.pay.naver.com##[class^="PanelWrapper_article"]:has([class^="AiTEMSTitle"])
-orders.pay.naver.com##[class^="PromotionBanner"]
-orders.pay.naver.com##[class^="ResultAccumulatePoint_area-banner"]
 smartstore.naver.com##[alt^="멤버십_제너럴소재"]
-smartstore.naver.com##[class*="banner"]
-smartstore.naver.com##[data-shp-area-id="externalbanner"]
-smartstore.naver.com##[data-shp-area-id="memboxbnfjoin"]
-smartstore.naver.com##[data-shp-inventory="banner"]
+smartstore.naver.com##[data-shp-area-id="externalbanner"],[data-shp-inventory="banner"],[data-shp-area-id="memboxbnfjoin"]
 smartstore.naver.com##fieldset > div > div > div > ul > div
 ! talks.naver.com
 talk.naver.com##._marketingMessage
 talk.naver.com##li.menu_item:nth-of-type(2)
-talks.naver.com##[class^="AdBanner"]
-talks.naver.com##[class^="banner-ad_wrap"]
+talks.naver.com##[class^="AdBanner"],[class^="banner-ad_wrap"]
 talks.naver.com##div[class^="GuideArea_wrap"]
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(3)
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(4)
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(5)
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(6)
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(7)
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(8)
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(9)
-talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(10)
+talks.naver.com##section[class^="SectionWrapper_wrap"]:nth-of-type(3),section[class^="SectionWrapper_wrap"]:nth-of-type(4),section[class^="SectionWrapper_wrap"]:nth-of-type(5),section[class^="SectionWrapper_wrap"]:nth-of-type(6),section[class^="SectionWrapper_wrap"]:nth-of-type(7),section[class^="SectionWrapper_wrap"]:nth-of-type(8),section[class^="SectionWrapper_wrap"]:nth-of-type(9),section[class^="SectionWrapper_wrap"]:nth-of-type(10)
 ! mycar.naver
-mycar.naver.com##div[class^="FeedManagement_advertisement"]
-mycar.naver.com##a[class^="Banner_article"]
-mycar.naver.com##[class^="FeedCardNationalOilBanner_article"]
-mycar.naver.com##[class^="AgreementLayer_content"]
+mycar.naver.com##div[class^="FeedManagement_advertisement"],a[class^="Banner_article"],[class^="FeedCardNationalOilBanner_article"],[class^="AgreementLayer_content"]
 ! booking.naver
-booking.naver.com##.banner_area
-booking.naver.com##.pay_guide_area
-booking.naver.com##[class^="PlusMembership_root"]
+booking.naver.com##.banner_area,.pay_guide_area,[class^="PlusMembership_root"]
 ! chzzk
 ||nng-phinf.pstatic.net/*/*_1500x240*.png$image
 ||nng-phinf.pstatic.net/*/*_1500x240*.jpg$image
 ||nng-phinf.pstatic.net/*.PNG/*_714x400.png$image
-chzzk.naver.com##[class^="top_banner"]
-chzzk.naver.com##[class^="skin_container__"]
-chzzk.naver.com##[class^="popup_dimmed"]
-chzzk.naver.com##[class^="loungehome_event_popup_main"]
-chzzk.naver.com##[class^="live_chatting_input_discount"]
-chzzk.naver.com###live_end_banner
+chzzk.naver.com##[class^="top_banner"],[class^="skin_container__"],[class^="popup_dimmed"],[class^="loungehome_event_popup_main"],[class^="live_chatting_input_discount"],#live_end_banner
 ! naver etc
 ||campaign-cdn.pstatic.net/filemanager/static/404error^
 tv.naver.com##[class^="index_banner_list"]
@@ -2148,26 +2049,20 @@ m-campaign.naver.com##.banner_area.swiper
 land.naver.com###_CastContainer
 
 ! - pandarank
-pandarank.net##[class$="justify-center"]
-pandarank.net##[data-ad-slot]
+pandarank.net##[class$="justify-center"],[data-ad-slot]
 pandarank.net##main.hidden.pc\:block:style(display: block !important;)
 pandarank.net##[class*="backdrop"]:has([data-gtm*="banner"])
 
 ! - teamblind / 블라인드
 ! web
 teamblind.com##[class^="article-list-pre"]:has( > div > p:has-text(광고))
-teamblind.com##[class*="-ad"]
-teamblind.com##.top_banner
-teamblind.com##.coupang_gnb
+teamblind.com##[class*="-ad"],.top_banner,.coupang_gnb
 
 ! - 포럼, 커뮤
 ! dcinside
 dcinside.com###comment_li_0
 dcinside.com###zzbang_div
-dcinside.com##.adv-group
-dcinside.com##.kakao_ad_area
-dcinside.com##.rightbanner1
-dcinside.com##.ub-content:has-text(AD)
+dcinside.com##.adv-group,.kakao_ad_area,[class^="rightbanner"],.ub-content:has-text(AD)
 issuefeed.dcinside.com###tbl-next-up:has([rel$="sponsored"])
 issuefeed.dcinside.com##.body-ad
 issuefeed.dcinside.com##[class*="page_content-sticky-bottom"]
@@ -2175,10 +2070,8 @@ issuefeed.dcinside.com##[class^="se-text-paragraph"]:has-text(?)
 issuefeed.dcinside.com##div > a > [src^="https://static"]
 issuefeed.dcinside.com##[title="advertisement"]
 ! fmkorea
-fmkorea.com##.fmad_naver_power_link
-fmkorea.com##.fmad_wrapper
-fmkorea.com##[id^="banner"]
-fmkorea.com##[class$="_ad"]
+fmkorea.com##.fmad_naver_power_link,.fmad_wrapper
+fmkorea.com##[id^="banner"],[class$="_ad"]
 fmkorea.com##.padding iframe[name^="fmad"]
 fmkorea.com##iframe[title="광고"]
 fmkorea.com##iframe[src*="loader.fmkorea.com/_loader/loader.php"]
@@ -2200,32 +2093,21 @@ i-boss.co.kr###topAd
 i-boss.co.kr##.topNoticeArea:has-text(광고)
 ! ppomppu
 ||cdn.ppomppu.co.kr/*/banner$image
-ppomppu.co.kr##.ad-banner
-ppomppu.co.kr##.power-link1
-ppomppu.co.kr##.power-link2
+ppomppu.co.kr##.ad-banner,.power-link1,.power-link2
 ppomppu.co.kr##.topSub-nav
 ppomppu.co.kr##[href^="https://s.ppomppu.co.kr/"]
 ppomppu.co.kr##.container > div > div:has([class^="ad_"])
 ppomppu.co.kr##.ad_container
 ! ruliweb
 ruliweb.com###board_read > .content_wrapper > div:has(> [id^="ad_"])
-ruliweb.com##.ad
-ruliweb.com##.ad_back_wrapper
-ruliweb.com##.adrr
 ruliweb.com##.notice_wrapper.fixed_layer1
-ruliweb.com##[class^"nbp_"]
-ruliweb.com##[class^="fixed_ad"]
-ruliweb.com##[href*="/adClick"]
-ruliweb.com##[id^="nbp_"]
+ruliweb.com##.ad,.ad_back_wrapper,.adrr,[class^="fixed_ad"],[href*="/adClick"]
+ruliweb.com##[class^"nbp_"],[id^="nbp_"]
 ruliweb.com##tr.list_inner
 ! meeco / 미코
-meeco.kr##.w_slide
-meeco.kr##.sidebar.sidebar2
-meeco.kr##[id^="kakao_ad"]
+meeco.kr##.w_slide,.sidebar.sidebar2,[id^="kakao_ad"]
 ! clien / 클리안
-clien.net##.ad_banner
-clien.net##.list_item:has-text(AD)
-clien.net##[class^="list_"]:has(.ad_banner)
+clien.net##.ad_banner,.list_item:has-text(AD),[class^="list_"]:has(.ad_banner)
 ! ygosu / 와이고수
 ygosu.com,ppss.kr,tgd.kr##+js(no-setTimeout-if, [native code], 0)
 ygosu.com##+js(abort-on-stack-trace, XMLHttpRequest.prototype.send, /th:\d+\s+[a-zA-Z]\d\/<@[^\t]+\t\s[a-zA-Z]\d@|th:\d+\s+in[a-zA-Z\d:;]+\t\s[a-zA-Z]\d\si/)
@@ -2235,26 +2117,16 @@ aagag.com#$#.la { height: 0px !important; width: 0px !important; }
 aagag.com#@#.la:style(height: 0px !important; width: 0px !important;)
 @@||pagead2.googlesyndication.com/pagead/js/adsbygoogle.js$xmlhttprequest,domain=aagag.com
 aagag.com##.bottom.center.sAlert
-aagag.com##.la
-aagag.com##.mid.la
-aagag.com##.mid2.la
-aagag.com##.l300x250
-aagag.com##.tleft
+aagag.com##.la,.mid.la,.mid2.la,.l300x250,.tleft
 ! dvdprime
-dvdprime.com###top_banner
-dvdprime.com##[id^="ad_view"]
-dvdprime.com##.menu_left_banner
-dvdprime.com##.get_ad_img
+dvdprime.com###top_banner,.menu_left_banner
+dvdprime.com##[id^="ad_view"],.get_ad_img
 dvdprime.com##.flexslider
 ! newduck
-newduck.net##.custom-banner
-newduck.net##.pc_top_ad
-newduck.net##[class^="code-list"]
+newduck.net##.custom-banner,.pc_top_ad,[class^="code-list"]
 ! XDA
-xda-developers.com##[class*="ad-zone"]
-xda-developers.com##[id*="ad-zone"]
+xda-developers.com##[class*="ad-zone"],[id*="ad-zone"],[data-original-ad-element-id]
 xda-developers.com##[class="valnet-gallery"]
-xda-developers.com##[data-original-ad-element-id]
 xda-developers.com##.w-content .adblock
 xda-developers.com##[class^="w-adsninja-video-player"]
 ! xiaomi 관련 포럼
@@ -2314,11 +2186,8 @@ uploadrar.com##.hide2
 uploadrar.com##[id$="cookie-notice"]
 uploadrar.com##[class="card-body"]
 ! devuploads
-jytechs.in##.click-form
-jytechs.in##.home-heading
-jytechs.in##.premium
-jytechs.in##[class^="about"]
-jytechs.in##[id^="about"]
+jytechs.in##.click-form,.home-heading,.premium
+jytechs.in##[class^="about"],[id^="about"]
 jytechs.in##[id="featuredimage"]
 jytechs.in##+js(nano-stb)
 jytechs.in##main > div:nth-of-type(3)
