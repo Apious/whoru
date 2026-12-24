@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1224.2
+! Version: 2026.1224.3
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -1237,6 +1237,9 @@ interfootball.co.kr##.ad-template
 ! foeconomy, 포커스온
 foeconomy.co.kr##[class^="ads_"]
 foeconomy.co.kr##.banner_con
+! - christiantoday
+christiantoday.co.kr##.ad_wrapper
+christiantoday.co.kr###under_marketplace
 ! news-etc, 뉴스기타
 @@/openads/*
 ||*.newscj.com^
@@ -2830,8 +2833,8 @@ ondobook.net##[class^="each_bn_long2"]
 cokcok.stream##+js(nowoif)
 ||doppiocdn.com^$image
 ||cokcok.*/public/vast.php$xhr,1p
-||cokcok.*/assets/images$image
-||cokcok.*/assets/*$media
+||cokcok.*/assets/images$image,important
+||cokcok.*/assets/*$media,important
 cokcok50.com,cokcok49.com,cokcok48.com,cokcok47.com,cokcok46.com,cokcok45.com,cokcok44.com,cokcok43.com,cokcok42.com,cokcok41.com,cokcok40.com,cokcok39.com,cokcok38.com,cokcok37.com,cokcok36.com,cokcok35.com,cokcok34.com,cokcok33.com,cokcok32.com,cokcok31.com,cokcok30.com,cokcok29.com,cokcok28.com,cokcok27.com,cokcok26.com,cokcok25.com,cokcok24.com,cokcok23.com,cokcok22.com##.feature-grid
 cokcok50.com,cokcok49.com,cokcok48.com,cokcok47.com,cokcok46.com,cokcok45.com,cokcok44.com,cokcok43.com,cokcok42.com,cokcok41.com,cokcok40.com,cokcok39.com,cokcok38.com,cokcok37.com,cokcok36.com,cokcok35.com,cokcok34.com,cokcok33.com,cokcok32.com,cokcok31.com,cokcok30.com,cokcok29.com,cokcok28.com,cokcok27.com,cokcok26.com,cokcok25.com,cokcok24.com,cokcok23.com,cokcok22.com##[id*="banners"]
 cokcok50.com,cokcok49.com,cokcok48.com,cokcok47.com,cokcok46.com,cokcok45.com,cokcok44.com,cokcok43.com,cokcok42.com,cokcok41.com,cokcok40.com,cokcok39.com,cokcok38.com,cokcok37.com,cokcok36.com,cokcok35.com,cokcok34.com,cokcok33.com,cokcok32.com,cokcok31.com,cokcok30.com,cokcok29.com,cokcok28.com,cokcok27.com,cokcok26.com,cokcok25.com,cokcok24.com,cokcok23.com,cokcok22.com##[class*="banner"]
