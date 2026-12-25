@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1226.1
+! Version: 2026.1226.2
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -2311,7 +2311,6 @@ up-4ever.net##div.mb-5.col-lg-6.col-12
 workupload.com##[id^="div-gpt-ad"]
 zdrive.to##+js(nano-stb)
 filepuma.com##[class^="ad-"]
-loadedfiles.net##.nv-btn:has-text(Fast)
 
 ! - terabox.com, nephobox.com, 1024terabox.com, freeterabox.com, teraboxapp.com, teraboxurl.com, videyyy.com, freevidey.com, videynow.com, myvidey.com, cleandoods.com, doodssteam.com, doodspro.com, doodslink.com
 1024terabox.com##.bottom-tip-wrap 
@@ -2358,6 +2357,14 @@ videyyy.com##.bottom-tip-wrap
 videyyy.com##.seo-banner-img  
 videyyy.com##[class*="banner"]
 mapbox.com###onetrust-consent-sdk
+
+! - 9jarocks.net
+||bancadeltempoidea.org^$important
+9jarocks.net##center
+9jarocks.net##.stream-item-in-post
+9jarocks.net##.fa-fa-download:has-text(FAST)
+loadedfiles.net##.nv-btn:has-text(Fast)
+loadedfiles.net##[id="pt-host"]
 
 ! - watcha
 @@||googletagmanager.com^$domain=pedia.watcha.com,third-party
