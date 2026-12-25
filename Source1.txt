@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1224.3
+! Version: 2026.1226.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -1782,6 +1782,8 @@ lrepacks.net##iframe
 ! - youtube
 youtube-nocookie.com##.ytp-pause-overlay-container
 youtube.com##tp-yt-iron-overlay-backdrop
+youtube.com##ytd-popup-container.ytd-app
+youtube.com###player-ads
 
 ! - sooplive (구.아프리카)
 !||adballoon.sooplive.co.kr^
@@ -1956,6 +1958,7 @@ cafe.naver.com##.link_area.AsideLink
 cafe.naver.com##.smart_bot_area.AsideSmartBot
 cafe.naver.com##iframe#cafe_sdk_tgtLREC,iframe[title="광고"],[data-nlog-params*="\"is_ad\":true"]
 cafe.naver.com##div.AdvertArea:style(display: none !important; height: 0 !important; margin: 0 !important; padding: 0 !important;)
+cafe.naver.com###floatingda_home
 ! cafe.naver mobile
 m.cafe.naver.com###articleFeedList
 m.cafe.naver.com##.HomeFeedItem,.home_popular_articles,.home_recommend
@@ -2308,6 +2311,7 @@ up-4ever.net##div.mb-5.col-lg-6.col-12
 workupload.com##[id^="div-gpt-ad"]
 zdrive.to##+js(nano-stb)
 filepuma.com##[class^="ad-"]
+loadedfiles.net##.nv-btn:has-text(Fast)
 
 ! - terabox.com, nephobox.com, 1024terabox.com, freeterabox.com, teraboxapp.com, teraboxurl.com, videyyy.com, freevidey.com, videynow.com, myvidey.com, cleandoods.com, doodssteam.com, doodspro.com, doodslink.com
 1024terabox.com##.bottom-tip-wrap 
@@ -3120,6 +3124,7 @@ streamhihi.com##+js(nowoif)
 ##.adsbygoogle
 
 ! - 기타
+koroad.or.kr##.top-banner-cont
 namu.wiki##div > div > div > table:has([src$=".png"])
 ophel.app##body > div:nth-of-type(4)
 play.google.com##[data-node-index="2;0"][autoupdate]:has(>[data-node-index="21;0"]> header > div)
