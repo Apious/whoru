@@ -2044,6 +2044,8 @@ booking.naver.com##.banner_area,.pay_guide_area,[class^="PlusMembership_root"]
 ||nng-phinf.pstatic.net/*/*_1500x240*.jpg$image
 ||nng-phinf.pstatic.net/*.PNG/*_714x400.png$image
 chzzk.naver.com##[class^="top_banner"],[class^="skin_container__"],[class^="popup_dimmed"],[class^="loungehome_event_popup_main"],[class^="live_chatting_input_discount"],#live_end_banner
+chzzk.naver.com##[class^="_container_"]:has-text(치트키)
+/^https?:\/\/(?:api\.chzzk\.naver\.com\/service\/t\/.+|(?:gfp|siape)\.veta\.naver\.com(?:\/|$))/$domain=api.chzzk.naver.com
 ! naver etc
 ||campaign-cdn.pstatic.net/filemanager/static/404error^
 tv.naver.com##[class^="index_banner_list"]
@@ -2065,6 +2067,7 @@ teamblind.com##[class*="-ad"],.top_banner,.coupang_gnb
 
 ! - 포럼, 커뮤
 ! dcinside
+||nstatic.dcinside.com/ad/*/banner^$image
 dcinside.com###comment_li_0
 dcinside.com###zzbang_div
 dcinside.com##.adv-group,.kakao_ad_area,[class^="rightbanner"],.ub-content:has-text(AD)
@@ -2074,6 +2077,9 @@ issuefeed.dcinside.com##[class*="page_content-sticky-bottom"]
 issuefeed.dcinside.com##[class^="se-text-paragraph"]:has-text(?)
 issuefeed.dcinside.com##div > a > [src^="https://static"]
 issuefeed.dcinside.com##[title="advertisement"]
+gall.dcinside.com###hdline_ban
+gall.dcinside.com##[id^="kakao_ad"]
+gall.dcinside.com##[class$="banner1"]
 ! fmkorea
 fmkorea.com##.fmad_naver_power_link,.fmad_wrapper
 fmkorea.com##[id^="banner"],[class$="_ad"]
