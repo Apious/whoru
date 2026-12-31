@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1231.3
+! Version: 2027.0101.1
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -2054,7 +2054,6 @@ booking.naver.com##.banner_area,.pay_guide_area,[class^="PlusMembership_root"]
 ||nng-phinf.pstatic.net/*/*_1500x240*.jpg$image
 ||nng-phinf.pstatic.net/*.PNG/*_714x400.png$image
 chzzk.naver.com##[class^="top_banner"],[class^="skin_container__"],[class^="popup_dimmed"],[class^="loungehome_event_popup_main"],[class^="live_chatting_input_discount"],#live_end_banner
-chzzk.naver.com##[class^="_container_"]:has-text(치트키)
 /^https?:\/\/(?:api\.chzzk\.naver\.com\/service\/t\/.+|(?:gfp|siape)\.veta\.naver\.com(?:\/|$))/$domain=api.chzzk.naver.com
 ! naver etc
 ||campaign-cdn.pstatic.net/filemanager/static/404error^
