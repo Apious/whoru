@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1231.2
+! Version: 2026.1231.3
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -2376,6 +2376,7 @@ mapbox.com###onetrust-consent-sdk
 ! - 9jarocks.net
 ||bancadeltempoidea.org^$important
 9jarocks.net##center
+9jarocks.net##[id^="container-"]
 9jarocks.net##.stream-item-in-post
 9jarocks.net##.fa-fa-download:has-text(FAST)
 loadedfiles.net##.nv-btn:has-text(Fast)
