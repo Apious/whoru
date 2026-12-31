@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2026.1231.1
+! Version: 2026.1231.2
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -55,21 +55,25 @@ chatgpt.com##[class^="scope-"]:has(div[class]:has-text(광고))
 @@||api.github.com^$domain=github.com,important
 github.com$@$link[rel="manifest"]
 
-! - moviebox, 123movienow
+! - moviebox, 123movienow, moviebox01, moviebox26
+@@||pbcdnw.aoneroom.com/image/*$image
 ||*/pc-download-banner-finger$image
-movieboxhd.net##.pc-box
-movieboxhd.net##.pc-guide-mask
-movieboxhd.net##.popup-mask
-movieboxhd.net##.pc-detail-banner
+moviebox26.com##.pc-box
+moviebox26.com##.pc-guide-mask
+moviebox26.com##.popup-mask
+moviebox26.com##.pc-detail-banner
 ||*/pc-download-banner-finger$image
 ||aoneroom.com/*banner*$image
 ||aoneroom.com/image$image
-movie-box.co##[class^="third-party-ad"]
-movie-box.co##.mp-mask
-movie-box.co##[class="art-control art-control-time"]
-movie-box.co##.trial-countdown-bar
-movie-box.co##[class^="third-party-ad"]
-movie-box.co##article.comp-box:has(h2:has-text(Discover More))
+moviebox01.com##[class^="third-party-ad"]
+moviebox01.com##.mp-mask
+moviebox01.com##[class="art-control art-control-time"]
+moviebox01.com##.trial-countdown-bar
+moviebox01.com##[class^="third-party-ad"]
+moviebox01.com##article.comp-box:has(h2:has-text(Discover More))
+moviebox01.com##.third-party-ad
+moviebox01.com##body > div:nth-of-type(3)
+moviebox01.com##.wefeed-ad
 
 ! - nicepay, niceid, 나이스
 ||nicepay.co.kr/images/email/*$image
@@ -272,6 +276,7 @@ jobkorea.co.kr##[class="entrance_bnr"]
 jobkorea.co.kr##[id="lottie-model"]
 jobkorea.co.kr##article[id="event"]
 jobkorea.co.kr##[class*="tvc-banner"]
+jobkorea.co.kr###recommended-section:has-text(AD)
 ! albamon
 albamon.com##.app > div > main > div > div > div > div[class^="Login_tvcf"]
 albamon.com###gnb-top-banner
@@ -844,8 +849,7 @@ mdjournal.kr##.wrap_new_13.auto-p06.auto-article
 ! nate
 @@||adimg.nate.com^
 ! Search bar hidden problem
-nate.com#@##topAd
-nate.com#@#.topAd
+nate.com###topAd
 nate.com##.top_ad_area
 ! nate ai
 @@/stat.js?$1p,domain=nate.com
@@ -1653,6 +1657,11 @@ danawa.com##[id^="powerShopping"]
 danawa.com##.spon_ad
 danawa.com##ul[data-sentry-block] > li:has-text(광고)
 danawa.com##main > div > div > div:has-text(광고)
+danawa.com##[id^="nestAds"]
+danawa.com##[id$="bnr"]
+danawa.com##.dnw-bp-lg > [class^="_flex-col"]:has-text(광고)
+danawa.com##.dnw-bp-lg > [class^="_flex-col"]:has-text(보험)
+
 
 ! - Kakao, Daum
 @@||cs-center.kakao.com^
@@ -1744,6 +1753,7 @@ store.kakao.com##fu-view-main-top-banner
 tistory.com#@#.ad-wp
 tistory.com#@#+js(abort-current-script, $, div.adsbygoogle)
 tistory.com##.adfit.revenue_unit_item
+tistory.com##.adsbygoogle
 tistory.com##.container_layer_type2
 tistory.com##.donation
 tistory.com##.kakao_ad_area
@@ -2382,6 +2392,8 @@ pedia.watcha.com##[href*="/notices"]
 pedia.watcha.com##[href*="/promotions"]
 pedia.watcha.com##[id="root"] section:has(> div[class^="media-area"])
 pedia.watcha.com##[rel^="noreferrer"]
+pedia.watcha.com##[class^="_eventBanner"]
+pedia.watcha.com##[class^="_adSection"]
 watcha.com##.disableBodyScrolling:style(overflow:  auto!important;)
 watcha.com##[class]:has(>section>header:has-text(AD))
 watcha.com##[class^="_adCell"] > [class^="_linkSection"]
@@ -2728,6 +2740,7 @@ eyes.co.kr##.quick_menu
 eyes.co.kr##.top-goto
 eyes.co.kr##.line-benner
 eyes.co.kr##.benner
+eyes.co.kr##.swiper-container-initialized.top_banner_wrap
 ! tplusmobile
 tplusmobile.com##.pc.btn-login-phone
 tplusmobile.com##.notice-swiper
