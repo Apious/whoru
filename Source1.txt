@@ -1,7 +1,7 @@
 [ Source1 ]
 ! Title: Source1
 ! Homepage: https://github.com/Apious/whoru
-! Version: 2027.0102.3
+! Version: 2027.0102.4
 ! Expires: 1 day (update frequency)
 ! Description: 콘텐츠 필터 | https://codeberg.org/Apious/whoru/raw/branch/main/Source1.txt
 ! Note: 웹 페이지 오류에 의한 필터 차단이 부분적으로 예외 될 수 있습니다.
@@ -571,6 +571,7 @@ kormedi.com##.sidebar-col-ad-left
 kormedi.com##[class^="banner"]
 kormedi.com##.code-block
 ! chosun, 조선
+@@||cdn.it.chosun.com/bannerpop/uploads/image/*.gif$image,1p
 ||*.health.chosun.com/*banner*
 ||health.chosun.com/*banner*.jpg$image
 chosun.com###banner-top-google
@@ -591,6 +592,7 @@ chosun.com##[class$="_banner"]
 chosun.com##[class^="ad"]
 chosun.com##[id^="ad_"]
 chosun.com##div.box--hidden-md.box--hidden-lg.box--bg-grey-20
+chosun.com##div[style^="margin"]:has-text(AD)
 it.chosun.com##.desktop
 it.chosun.com##.inner
 it.chosun.com##.news_letter
@@ -622,6 +624,9 @@ dongascience.com##.mobile-small-articles.w-full > .rounded.overflow-hidden.w-ful
 dongascience.com##div > .w-full.block
 ! news.sbs
 ||sbs.co.kr/news/ad^$subdocument
+sbs.co.kr##[class^=ad-]
+sbs.co.kr##div:has(> amp-embed)
+sbs.co.kr##[class$=_ad]
 news.sbs.co.kr###pushBreaking
 news.sbs.co.kr##.w_banner
 news.sbs.co.kr##.w_prom_rolling
@@ -1766,6 +1771,7 @@ tistory.com##[class^="sliding-banner"]
 tistory.com##[data-og-host="www.coupang.com"]
 tistory.com##[data-tistory-react-app$="Ad"]
 tistory.com##div.module_plugin.module:nth-of-type(1)
+tistory.com##p > .google-anno-skip
 
 ! - wordpress
 wordpress.com##.offer-card--stacked.components-card
@@ -1932,6 +1938,8 @@ naver.com##.nplus_wrap
 naver.com##.st_show._tutorial_wrap.section_tutorial
 naver.com##.type_load
 naver.com##[class="link_headline"]:has(> [alt^="[광고]"])
+naver.com##[class*=whale_banner]
+naver.com##div:has(> [data-nlog-area$=".aitabbanner"])
 ! m.place.naver.com
 m.place.naver.com###feed_tab_top_ad,#home_tab_top_ad,#place_tab_top_ad,#review_tab_top_ad,#timeline_detail_ad,#visit_tab_top_ad
 m.place.naver.com##.no_margin.place_section > ul > li:has( > div > div > a > .place_blind)
@@ -2033,6 +2041,8 @@ shopping.naver.com##[data-cy="card-section-card_section"] [href*="/festa/onsale/
 shopping.naver.com##[id="12-SHORTPICK"]
 shopping.naver.com##div[class^="card_section_card"]:has(> ._nlog_click)
 shopping.naver.com##div[class^="card_section_card"]:has(> [class^="todayBenefit"])
+shopping.naver.com##div:has(> div > [data-shp-area-id="adinfo"])
+shopping.naver.com###content > div > div:has([title="광고"])
 ! smartstore.naver
 orders.pay.naver.com##[class*="banner"],[class^="OrderDetailPointBanner_article"],[class^="PromotionBanner"],[class^="ResultAccumulatePoint_area-banner"]
 orders.pay.naver.com##[class^="PanelWrapper_article"]:has([class^="AiTEMSTitle"])
@@ -2253,9 +2263,10 @@ upfiles-urls.com##[class="ad-element"]
 upfiles.app##.faqs
 upfiles.app##fieldset
 ! upfilesgo
+@@||adsboosters.xyz^$domain=upfilesgo.com
 @@||centratag.com^$domain=upfilesgo.com
 @@||cleverwebserver.com^$domain=upfilesgo.com
-@@||adsboosters.xyz^$domain=upfilesgo.com
+@@||dampedvisored.com^$domain=upfilesgo.com
 @@||vaudona.com^$domain=upfilesgo.com
 ! upfion
 upfion.com##.faqs
